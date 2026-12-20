@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="velvet" data-mode="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2C2830">
+<title>Mohanraj &amp; Ragini – Wedding Invitation</title>
+<meta name="description" content="Wedding of R. Mohanraj and M. Ragini on Friday, 12 March 2027 at Premadass Thirumana Mandapam, Thiruverkadu, Chennai.">
+<script>
+// Use the saved theme and light or dark choice, else Velvet and the phone's setting
+(function(){var m,p;try{m=localStorage.getItem("mode");p=localStorage.getItem("palette")}catch(e){}
+document.documentElement.dataset.theme=p||"velvet";
+document.documentElement.dataset.mode=m||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@700&family=Cormorant+Garamond:wght@600;700&family=Cinzel:wght@600;700&family=DM+Serif+Display&family=Noto+Sans+Tamil:wght@400;700&family=Noto+Serif+Tamil:wght@700&family=Hind+Madurai:wght@700&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+/* Four colour themes from your screenshots (3 colours each). Everything else is derived. */
+:root,:root[data-theme="velvet"]{--deep:#2C2830;--soft:#6B587C;--pop:#F3BF4C;--display:"Cormorant Garamond",Georgia,serif;--dw:700;--ds:1.14;--ta-font:"Noto Serif Tamil",serif;--ta-w:700}
+:root[data-theme="bloom"]{--deep:#4A0F24;--soft:#F6CBD4;--pop:#2DC92A;--display:"Playfair Display",Georgia,serif;--dw:700;--ds:1;--ta-font:"Noto Sans Tamil",sans-serif;--ta-w:700}
+:root[data-theme="forest"]{--deep:#2D493B;--soft:#F3EADB;--pop:#FF7F50;--display:"Cinzel",Georgia,serif;--dw:700;--ds:.84;--ta-font:"Hind Madurai",sans-serif;--ta-w:700}
+:root[data-theme="navy"]{--deep:#1B274A;--soft:#E7D7BA;--pop:#F38C2B;--display:"DM Serif Display",Georgia,serif;--dw:400;--ds:1;--ta-font:"Noto Sans Tamil",sans-serif;--ta-w:700}
+:root{
+  --sans:"Montserrat",system-ui,sans-serif;
+  --bg:color-mix(in srgb,var(--soft) 22%,#fff);--surface:#fff;--ink:color-mix(in srgb,var(--deep) 92%,#000);--head:var(--deep);
+  --muted:color-mix(in srgb,var(--deep) 80%,#fff);--line:color-mix(in srgb,var(--soft) 40%,#fff);
+  --btn:var(--deep);--btn-ink:#fff;--pop-ink:color-mix(in srgb,var(--pop) 45%,#000);
+  --nav:color-mix(in srgb,var(--bg) 94%,transparent);--shadow:0 10px 30px color-mix(in srgb,var(--deep) 14%,transparent);
+  --hero-ink:color-mix(in srgb,var(--soft) 40%,#fff);color-scheme:light}
+:root[data-mode="dark"]{
+  --bg:color-mix(in srgb,var(--deep) 45%,#000);--surface:color-mix(in srgb,var(--deep) 75%,#000);
+  --ink:color-mix(in srgb,var(--soft) 30%,#fff);--head:color-mix(in srgb,var(--soft) 40%,#fff);
+  --muted:color-mix(in srgb,var(--soft) 55%,#fff);--line:color-mix(in srgb,var(--soft) 28%,var(--deep));
+  --btn:var(--pop);--btn-ink:#14090d;--pop-ink:var(--pop);--shadow:0 10px 30px rgba(0,0,0,.5);color-scheme:dark}
+
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+html.menu-open{overflow:hidden}
+body{font-family:var(--sans);color:var(--ink);background:var(--bg);line-height:1.75;font-size:1.0625rem;transition:background .3s,color .3s}
+a{color:inherit}
+p+p{margin-top:.5rem}
+:focus-visible{outline:3px solid var(--pop-ink);outline-offset:3px}
+:root[data-mode="dark"] :focus-visible{outline-color:var(--pop)}
+.skip{position:absolute;left:.75rem;top:-80px;z-index:50;padding:.75rem 1.1rem;border-radius:12px;background:var(--btn);color:var(--btn-ink);font-weight:700}
+.skip:focus{top:.75rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* Header */
+.bar{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:.5rem;padding:.5rem .75rem;background:var(--nav);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.ic{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--head);font-size:1.3rem;cursor:pointer;display:grid;place-items:center}
+.mono{flex:1;display:flex;align-items:center;justify-content:flex-start;min-height:48px;font-family:var(--display);font-weight:var(--dw);color:var(--head);font-size:calc(1.35rem*var(--ds));text-decoration:none}
+
+/* Left drawer with nested accordions */
+.scrim{position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.55);opacity:0;visibility:hidden;transition:opacity .3s,visibility 0s .3s}
+.drawer{position:fixed;top:0;bottom:0;right:0;z-index:30;width:min(88vw,350px);overflow-y:auto;background:var(--surface);color:var(--ink);padding:1rem 1rem 2.5rem;border-radius:26px 0 0 26px;box-shadow:var(--shadow);transform:translateX(102%);visibility:hidden;transition:transform .3s,visibility 0s .3s}
+.menu-open .scrim{opacity:1;visibility:visible;transition:opacity .3s}
+.menu-open .drawer{transform:none;visibility:visible;transition:transform .3s}
+.dh{display:flex;align-items:center;justify-content:space-between;margin-bottom:.5rem}
+.dh b{font-family:var(--display);font-weight:var(--dw);font-size:calc(1.3rem*var(--ds));color:var(--head)}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:.5rem;min-height:56px;padding:.4rem .25rem;font-weight:700;color:var(--head);cursor:pointer}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:9px;height:9px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);transition:transform .2s}
+details[open]>summary::after{transform:rotate(-135deg)}
+.sub{display:grid;padding:0 0 .75rem .6rem}
+.sub a{padding:.75rem .6rem;border-radius:10px;text-decoration:none;color:var(--ink)}
+.sub a:hover,.top:hover{background:var(--line)}
+.sub details{border:0}.sub summary{min-height:48px;font-weight:600;color:var(--ink)}
+.top{display:block;padding:1rem .25rem;border-bottom:1px solid var(--line);text-decoration:none;font-weight:700;color:var(--head)}
+.modes{display:flex;gap:.6rem;padding:.25rem 0 1rem}
+.th{flex:1;padding:.8rem;border-radius:16px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:700 1rem var(--sans);cursor:pointer;text-align:center;min-height:52px}
+.th[aria-pressed="true"]{border-color:var(--pop-ink);background:var(--surface)}
+.themes{display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem;padding:.25rem 0 1rem}
+.tb{display:grid;place-items:center;padding:.4rem .2rem;min-height:52px;border-radius:14px}
+.tb[aria-pressed="true"]{box-shadow:0 0 0 2px var(--pop-ink)}
+.sw{display:flex}.sw i{width:20px;height:20px;border-radius:50%;border:2px solid var(--surface);margin-right:-7px}.sw i:last-child{margin-right:0}
+.pill{height:48px;padding:0 1.1rem;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--head);font:700 .95rem var(--sans);cursor:pointer}
+
+/* Hero */
+.hero{min-height:calc(100svh - 64px);display:grid;place-items:center;text-align:center;color:#fff;padding:3rem 1.25rem;
+background:linear-gradient(color-mix(in srgb,var(--deep) 78%,transparent),color-mix(in srgb,var(--deep) 92%,#000)),url(couple.jpg) center 15%/cover,var(--deep)}
+.eyebrow{font-family:var(--ta-font);font-weight:var(--ta-w);font-size:1.4rem;line-height:1.6}
+.hero h1{font-family:var(--display);font-weight:var(--dw);font-size:calc(clamp(3rem,15vw,5.4rem)*var(--ds));line-height:1.1;color:var(--hero-ink);margin:.2em 0}
+.amp{display:block;font:400 .6em "Great Vibes",cursive;color:var(--pop);margin:.05em 0}
+.lede{font-size:1.2rem;max-width:20em;margin:0 auto}
+.when{display:inline-block;margin:1.25rem 0 1rem;padding:.55rem 1.4rem;border:2px solid var(--pop);border-radius:999px;background:rgba(20,12,24,.6);color:var(--pop);font-weight:700;font-size:1.1rem}
+.cap{font-size:1rem;color:var(--hero-ink);margin-bottom:.6rem}
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem;max-width:380px;margin:0 auto}
+.count div{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);border-radius:16px;padding:.75rem .2rem}
+.count b{display:block;font-size:1.9rem;line-height:1.2}
+.count small{font-size:.95rem;color:var(--hero-ink)}
+.done{font-size:1.5rem;font-weight:700}
+.cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
+.hero .cta{justify-content:center}
+.btn{display:inline-block;padding:.9rem 1.6rem;border-radius:999px;background:var(--btn);color:var(--btn-ink);font:700 1.05rem var(--sans);text-decoration:none;border:0;cursor:pointer;min-height:52px;text-align:center}
+.hero .btn{background:var(--pop);color:#14090d}
+.hero .btn.alt{background:transparent;color:#fff;border:2px solid #fff}
+
+/* Sections */
+section{padding:4rem 1.25rem}
+.wrap{max-width:580px;margin:0 auto}
+.c{text-align:center}
+h2{font-family:var(--display);font-weight:var(--dw);color:var(--head);font-size:calc(clamp(1.9rem,8vw,2.6rem)*var(--ds));line-height:1.2;margin-bottom:.75rem}
+h2+p{color:var(--muted);margin-bottom:2rem}
+.leaf{display:block;margin:0 auto 1rem;width:90px;height:22px;color:var(--pop)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:26px;padding:2rem 1.5rem;box-shadow:var(--shadow)}
+h3{font-family:var(--display);font-weight:var(--dw);color:var(--head);font-size:calc(1.45rem*var(--ds));line-height:1.35}
+.line{color:var(--pop-ink);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.tl{list-style:none;padding:0;margin:0 0 2rem;border-left:3px solid var(--pop)}
+.tl li{position:relative;padding:0 0 2rem 1.5rem}
+.tl li:last-child{padding-bottom:0}
+.tl li::before{content:"";box-sizing:border-box;position:absolute;left:-1.5px;top:.7rem;width:24px;height:24px;transform:translateX(-50%);border-radius:50%;background:var(--surface);border:5px solid var(--pop)}
+.tl h3:lang(ta){font-family:var(--ta-font);font-weight:var(--ta-w);font-size:1.3rem;line-height:1.5}
+.mean{color:var(--muted);font-size:.98rem;margin:.15rem 0 .5rem}
+.tl .d{font-weight:700;color:var(--pop-ink)}
+.label{font-weight:700;color:var(--pop-ink)}
+.venue{font-family:var(--display);font-weight:var(--dw);font-size:calc(1.4rem*var(--ds));line-height:1.35;color:var(--head)}
+.note{margin-top:1.5rem;color:var(--muted)}
+.fam{display:grid;gap:1.75rem}
+.fam strong{display:block;font-family:var(--display);font-weight:var(--dw);font-size:calc(1.4rem*var(--ds));line-height:1.35;color:var(--head);margin-bottom:.25rem}
+.fam span{color:var(--muted)}
+.orn{color:var(--pop-ink);font-size:1.4rem}
+.snap{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:.25rem}
+.snap::-webkit-scrollbar{display:none}
+.snap .card{flex:0 0 100%;scroll-snap-align:center;text-align:center}
+.snap p{color:var(--muted);margin-top:.9rem}
+.hint{margin-top:.9rem;color:var(--muted);font-size:.95rem}
+.dots{display:flex;justify-content:center;gap:.6rem;margin-top:1.25rem}
+.dots i{width:10px;height:10px;border-radius:50%;background:var(--line);transition:.2s}
+.dots i.on{background:var(--pop-ink);width:26px;border-radius:6px}
+form{background:var(--bg);border:1px solid var(--line);border-radius:26px;padding:1.75rem 1.4rem;box-shadow:var(--shadow)}
+label{display:block;font-weight:700;margin:1.2rem 0 .4rem;color:var(--head)}
+label:first-child{margin-top:0}
+input,textarea{width:100%;font:inherit;color:var(--ink);padding:1rem;border:2px solid var(--muted);border-radius:16px;background:var(--surface)}
+input:focus,textarea:focus{border-color:var(--pop-ink);outline:none}
+textarea{min-height:150px;resize:vertical}
+.cnt{display:block;text-align:right;font-size:.95rem;color:var(--muted)}
+form .btn{width:100%;margin-top:1.4rem}
+#msg{min-height:1.7rem;margin-top:.9rem;text-align:center;font-weight:600;color:var(--pop-ink)}
+.toast{position:fixed;left:50%;bottom:24px;z-index:40;max-width:90vw;transform:translate(-50%,20px);background:var(--btn);color:var(--btn-ink);display:flex;align-items:center;gap:.6rem;padding:.35rem .4rem .35rem 1.3rem;border-radius:999px;font-weight:700;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:.25s}
+.toast button{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:rgba(127,127,127,.28);color:inherit;font-size:1rem;cursor:pointer}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+footer{padding:3.5rem 1.25rem 4rem;text-align:center;background:var(--deep);color:var(--hero-ink);font-size:1.3rem;font-weight:600;line-height:1.6}
+footer small{display:block;margin-top:.8rem;font-size:1rem;font-weight:400}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="bar">
+  <a class="mono" href="#top" aria-label="Mohanraj and Ragini, back to top">M &amp; R</a>
+  <button class="pill" id="themes-btn" type="button">Themes</button>
+  <button class="ic" id="mode" type="button" aria-label="Switch to dark mode">&#9790;</button>
+  <button class="ic" id="open" type="button" aria-label="Open menu" aria-controls="drawer" aria-expanded="false">&#9776;</button>
+</header>
+
+<div class="scrim" id="scrim"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"><span id="tmsg"></span><button type="button" id="tclose" aria-label="Close message">&#10005;</button></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Menu">
+  <div class="dh"><b>Mohanraj &amp; Ragini</b><button class="ic" id="close" type="button" aria-label="Close menu">&#10005;</button></div>
+
+  <details open>
+    <summary>Schedule &amp; venue</summary>
+    <div class="sub">
+      <details>
+        <summary>Dates and times</summary>
+        <div class="sub">
+          <a href="#pandhakkal">Pandhakkal · 10 March</a>
+          <a href="#reception">Reception · 11 March</a>
+          <a href="#wedding">Wedding · 12 March</a>
+        </div>
+      </details>
+      <a href="#venue">Hall and directions</a>
+    </div>
+  </details>
+  <details>
+    <summary>Our families</summary>
+    <div class="sub"><a href="#groom">Groom’s family</a><a href="#bride">Bride’s family</a><a href="#contact">Contact</a></div>
+  </details>
+  <details>
+    <summary>Our journey</summary>
+    <div class="sub"><a href="#s1">A connection through destiny</a><a href="#s2">Blessed by tradition</a><a href="#s3">Two families, one beginning</a><a href="#s4">A promise for tomorrow</a></div>
+  </details>
+  <a class="top" href="#wishes-s">Leave a message</a>
+  <details id="look" open>
+    <summary>Appearance</summary>
+    <div class="sub">
+      <details open>
+        <summary>Colour theme</summary>
+        <div class="themes">
+          <button class="th tb" type="button" data-t="velvet" data-n="Velvet" aria-label="Velvet theme"><span class="sw" aria-hidden="true"><i style="background:#2C2830"></i><i style="background:#6B587C"></i><i style="background:#F3BF4C"></i></span></button>
+          <button class="th tb" type="button" data-t="bloom" data-n="Bloom" aria-label="Bloom theme"><span class="sw" aria-hidden="true"><i style="background:#4A0F24"></i><i style="background:#F6CBD4"></i><i style="background:#2DC92A"></i></span></button>
+          <button class="th tb" type="button" data-t="forest" data-n="Forest" aria-label="Forest theme"><span class="sw" aria-hidden="true"><i style="background:#2D493B"></i><i style="background:#F3EADB"></i><i style="background:#FF7F50"></i></span></button>
+          <button class="th tb" type="button" data-t="navy" data-n="Navy" aria-label="Navy theme"><span class="sw" aria-hidden="true"><i style="background:#1B274A"></i><i style="background:#E7D7BA"></i><i style="background:#F38C2B"></i></span></button>
+        </div>
+      </details>
+      <details open>
+        <summary>Light or dark</summary>
+        <div class="modes"><button class="th" type="button" data-m="light">&#9788; Light</button><button class="th" type="button" data-m="dark">&#9790; Dark</button></div>
+      </details>
+    </div>
+  </details>
+</aside>
+
+<main id="main">
+<section class="hero" id="top" aria-labelledby="h1">
+  <div>
+    <p class="eyebrow" lang="ta">திருமண அழைப்பிதழ்</p>
+    <h1 id="h1">Mohanraj <span class="amp">&amp;</span> Ragini</h1>
+    <p class="lede">Our elders have fixed the day. Please come and bless us.</p>
+    <p class="when">Friday, 12 March 2027</p>
+    <p class="cap">Time left until the muhurtham</p>
+    <div class="count" id="count" role="timer"></div>
+    <div class="cta">
+      <a class="btn" href="#celebration">See the schedule</a>
+      <a class="btn alt" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Mohanraj+%26+Ragini+Wedding&amp;dates=20270312T003000Z/20270312T020000Z&amp;location=Premadass+Thirumana+Mandapam%2C+Sivan+Kovil+Road%2C+Thiruverkadu%2C+Chennai">Save the date</a>
+    </div>
+  </div>
+</section>
+
+<section id="celebration" aria-labelledby="t-cel">
+  <div class="wrap">
+    <div class="c"><svg class="leaf" viewBox="0 0 90 22" aria-hidden="true"><path d="M2 11 C25 -4 45 -4 45 11 C45 26 65 26 88 11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+    <h2 id="t-cel">Celebration</h2><p>Please join us on any of these days, or on all three.</p></div>
+    <div class="card">
+      <ol class="tl">
+        <li id="pandhakkal"><h3 lang="ta">பந்தக்கால்</h3><p class="mean">Pandhakkal: the ritual that begins the wedding</p><p class="d">Wednesday, 10 March 2027</p><p>4:30 – 6:00 AM</p></li>
+        <li id="reception"><h3 lang="ta">வரவேற்பு</h3><p class="mean">Reception: an evening to meet and bless the couple</p><p class="d">Thursday, 11 March 2027</p><p>From 6:00 PM</p></li>
+        <li id="wedding"><h3 lang="ta">சுபமுகூர்த்தம்</h3><p class="mean">Wedding ceremony: the muhurtham, when the marriage takes place</p><p class="d">Friday, 12 March 2027</p><p>6:00 – 7:30 AM</p></li>
+      </ol>
+      <p class="label">Where</p>
+      <p class="venue" id="venue">Premadass Thirumana Mandapam</p>
+      <p>Sivan Kovil Road, Thiruverkadu,<br>Chennai – 600077</p>
+      <p>The reception and the wedding ceremony will both be held in this hall.</p>
+      <div class="cta"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Premadass+Thirumana+Mandapam+Thiruverkadu+Chennai">Get directions to the hall</a></div>
+      <p class="note">Coming by bus? Take route 159, 72, 59, 29E or 50 and get down at Thiruverkadu Bus Stand.</p>
+    </div>
+  </div>
+</section>
+
+<section id="families" style="background:var(--surface)" aria-labelledby="t-fam">
+  <div class="wrap c">
+    <h2 id="t-fam">Our families</h2><p>Two families, joined by the blessings of their elders.</p>
+    <div class="fam">
+      <div id="groom"><strong>Selvan R. Mohanraj, B.Tech., IT</strong><span>Son of Thiru S.R. Rajendran &amp; Thirumathi R. Ruckmani<br>Thiruverkadu, Chennai</span></div>
+      <div class="orn" aria-hidden="true">&#10022;</div>
+      <div id="bride"><strong>Selvi M. Ragini, B.Sc.</strong><span>Daughter of Thiru M. Murugan &amp; Thirumathi M. Padmavathi<br>Kanchipuram</span></div>
+    </div>
+    <div class="note" id="contact"><p>Best compliments from friends and relatives.</p><p>Need help on the day?</p><p><a class="btn" href="tel:+919445312434">Call 94453 12434</a></p></div>
+  </div>
+</section>
+
+<section id="story" aria-labelledby="t-story">
+  <div class="wrap c">
+    <h2 id="t-story">A beautiful journey, guided by destiny</h2>
+    <p>Some journeys begin with a search, but ours began with faith, family blessings, and the belief that everything happens at the right time.</p>
+    <div class="snap" id="snap" tabindex="0" aria-label="Four short notes about our journey, swipe sideways">
+      <div class="card" id="s1"><h3>A connection through destiny</h3><p>Our families found each other through a matrimonial platform. What began as a simple introduction soon became the beginning of a beautiful journey, guided by faith and the blessings of our elders.</p></div>
+      <div class="card" id="s2"><h3>Blessed by tradition</h3><p>With our families’ guidance, our jathagams were matched, and important discussions followed. With faith in tradition and prayers for a good beginning, our families took the next step towards bringing us together.</p></div>
+      <div class="card" id="s3"><h3>Two families, one beginning</h3><p>Our families met, shared conversations, laughter, and a meal together. It was more than just a family gathering; it was the coming together of two families with happiness, warmth, and blessings.</p></div>
+      <div class="card" id="s4"><h3>A promise for tomorrow</h3><p>On November 15, surrounded by our loved ones and the blessings of our families, we celebrated our engagement. A beautiful new chapter began, carrying our traditions, faith, and hopes for a lifetime together.</p></div>
+    </div>
+    <div class="dots" id="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+    <p class="hint">Swipe sideways to read more.</p>
+  </div>
+</section>
+
+<section id="wishes-s" style="background:var(--surface)" aria-labelledby="t-wish">
+  <div class="wrap">
+    <div class="c"><h2 id="t-wish">Leave a message for us</h2><p>Type your name and message, then tap Send. WhatsApp opens so you can send it to the family. Any reply comes to you there.</p></div>
+    <form id="wf">
+      <label for="n">Your name</label>
+      <input id="n" required maxlength="60" autocomplete="name">
+      <label for="m">Your message</label>
+      <textarea id="m" required maxlength="400" aria-describedby="cnt"></textarea>
+      <span class="cnt" id="cnt">0 / 400</span>
+      <button class="btn" id="send" type="button">Send your wishes</button>
+      <p id="msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  With the blessings of our elders,<br>Mohanraj &amp; Ragini
+  <small>We look forward to seeing you on 12 March 2027.</small>
+</footer>
+
+<script>
+const $ = id => document.getElementById(id), root = document.documentElement;
+const save = (k, v) => { try { localStorage.setItem(k, v); } catch(e){} };
+
+// Light / dark
+function paint(){
+  const dark = root.dataset.mode === "dark";
+  $("mode").innerHTML = dark ? "&#9788;" : "&#9790;";
+  $("mode").setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
+  document.querySelectorAll("[data-m]").forEach(b => b.setAttribute("aria-pressed", b.dataset.m === root.dataset.mode));
+  document.querySelectorAll("[data-t]").forEach(b => b.setAttribute("aria-pressed", b.dataset.t === root.dataset.theme));
+  document.querySelector('meta[name="theme-color"]').content = getComputedStyle(root).getPropertyValue("--deep").trim();
+}
+let tt;
+function toast(msg, ms){ const el = $("toast"); $("tmsg").textContent = msg; el.classList.add("show"); clearTimeout(tt); tt = setTimeout(() => el.classList.remove("show"), ms || 2000); }
+$("tclose").onclick = () => { clearTimeout(tt); $("toast").classList.remove("show"); };
+function setMode(m, close){
+  root.dataset.mode = m; save("mode", m); paint();
+  const s = m === "dark" ? "Dark mode is on" : "Light mode is on";
+  if (close) setTimeout(() => { closeMenu(); toast(s); }, 250); else toast(s);
+}
+document.querySelectorAll("[data-m]").forEach(b => b.onclick = () => setMode(b.dataset.m, true));
+document.querySelectorAll("[data-t]").forEach(b => b.onclick = () => {
+  root.dataset.theme = b.dataset.t; save("palette", b.dataset.t); paint();
+  setTimeout(() => { closeMenu(); toast(b.dataset.n + " theme is on"); }, 250);
+});
+$("themes-btn").onclick = () => { openMenu(); $("look").open = true; };
+$("mode").onclick = () => setMode(root.dataset.mode === "dark" ? "light" : "dark", false);
+
+// Left drawer
+let last, sx = null;
+function openMenu(){ last = document.activeElement; root.classList.add("menu-open"); $("open").setAttribute("aria-expanded","true"); setTimeout(() => $("close").focus(), 50); }
+function closeMenu(){ if (!root.classList.contains("menu-open")) return; root.classList.remove("menu-open"); $("open").setAttribute("aria-expanded","false"); if (last) last.focus(); }
+$("open").onclick = openMenu; $("close").onclick = closeMenu; $("scrim").onclick = closeMenu;
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeMenu(); });
+$("drawer").querySelectorAll("a").forEach(a => a.addEventListener("click", closeMenu));
+$("drawer").addEventListener("touchstart", e => sx = e.touches[0].clientX, {passive:true});
+$("drawer").addEventListener("touchend", e => { if (sx !== null && e.changedTouches[0].clientX - sx > 60) closeMenu(); sx = null; }, {passive:true});
+const tops = [...$("drawer").querySelectorAll(":scope > details:not(#look)")];
+tops.forEach(d => d.addEventListener("toggle", () => { if (d.open) tops.forEach(o => { if (o !== d) o.open = false; }); }));
+
+// Countdown to the muhurtham (6:00 AM IST, 12 March 2027)
+const T = new Date("2027-03-12T06:00:00+05:30"), cd = $("count");
+function tick(){
+  const s = Math.floor((T - new Date()) / 1000);
+  if (s <= 0){ cd.style.display = "block"; cd.innerHTML = '<p class="done">The big day is here!</p>'; return; }
+  const v = [[Math.floor(s/86400),"days"],[Math.floor(s%86400/3600),"hours"],[Math.floor(s%3600/60),"mins"],[s%60,"secs"]];
+  cd.innerHTML = v.map(x => "<div><b>" + x[0] + "</b><small>" + x[1] + "</small></div>").join("");
+}
+
+// Story swipe dots
+const snap = $("snap"), dots = [...$("dots").children];
+snap.addEventListener("scroll", () => {
+  const k = Math.round(snap.scrollLeft / snap.clientWidth);
+  dots.forEach((d,i) => d.classList.toggle("on", i === k));
+}, {passive:true});
+
+// One button, two WhatsApp chats
+const NUMS = ["919445312434", "918056254846"];
+$("m").oninput = e => $("cnt").textContent = e.target.value.length + " / 400";
+$("wf").onsubmit = e => e.preventDefault();
+$("send").onclick = () => {
+  if (!$("wf").reportValidity()) return;
+  const text = "Hi Mohanraj & Ragini, congratulations! \uD83D\uDC90\n\n" + $("m").value.trim() + "\n\n\u2013 " + $("n").value.trim();
+  const url = n => "https://wa.me/" + n + "?text=" + encodeURIComponent(text);
+  const first = window.open(url(NUMS[0]), "_blank");
+  const second = window.open(url(NUMS[1]), "_blank");
+  const msg = $("msg"); msg.textContent = "";
+  if (!first) { location.href = url(NUMS[0]); return; }
+  if (!second) {
+    // Phones usually allow one new chat per tap, so offer the second number as a link
+    const a = document.createElement("a");
+    a.href = url(NUMS[1]); a.target = "_blank"; a.rel = "noopener"; a.className = "line";
+    a.textContent = "Send to 80562 54846 too";
+    msg.append(a);
+  }
+  toast("Sent successfully. Thank you!", 3000);
+  $("wf").reset(); $("cnt").textContent = "0 / 400";
+};
+
+paint(); tick(); setInterval(tick, 1000);
+</script>
+</body>
+</html>
